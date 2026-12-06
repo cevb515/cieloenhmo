@@ -2,23 +2,23 @@
   "ciudades": [
     {
       "nombre": "Hermosillo",
-      "temperatura": 17.0,
-      "sensacion": 15.7,
-      "humedad": 59,
-      "viento": 7.3,
-      "actualizado": "2026-12-05T18:30",
-      "amanecer": "2026-12-05T07:03",
-      "atardecer": "2026-12-05T17:25"
+      "temperatura": 10.3,
+      "sensacion": 8.7,
+      "humedad": 75,
+      "viento": 4.7,
+      "actualizado": "2026-12-06T02:45",
+      "amanecer": "2026-12-06T07:04",
+      "atardecer": "2026-12-06T17:25"
     },
     {
       "nombre": "Guadalajara",
-      "temperatura": 18.6,
-      "sensacion": 17.8,
-      "humedad": 64,
-      "viento": 8.1,
-      "actualizado": "2026-12-05T19:30",
-      "amanecer": "2026-12-05T07:15",
-      "atardecer": "2026-12-05T18:12"
+      "temperatura": 13.0,
+      "sensacion": 12.6,
+      "humedad": 85,
+      "viento": 4.2,
+      "actualizado": "2026-12-06T03:45",
+      "amanecer": "2026-12-06T07:16",
+      "atardecer": "2026-12-06T18:12"
     }
   ]
 }
